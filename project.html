@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROJEK PERTAMA</title>
+</head>
+<style>
+    body{
+        background: white;
+        font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .klik{
+        width: 100%;
+        height: 456vh;
+    }
+    .bks-klik{
+        width: 100%;
+        height: 12vh;
+        display: flex;
+        background: red;
+        justify-content: center;
+
+    }
+    .kil{
+        width: 90%;
+        height: 12vh;
+        font-size: 50px;
+        background: black;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .lop{
+        width: 100%;
+        height: 10vh;
+         background-color: rgb(190, 142, 235);
+        display: flex;
+        justify-content: center;
+    }
+    .kp{
+        width: 90%;
+        height: 10vh;
+        display: flex;
+        justify-content: space-between;
+    }
+    .jil{
+        width: 30%;
+        height: 10vh;
+        display: flex;
+        justify-content: left;
+        align-items: center;
+    }
+    .lo{
+        width: 14%;
+        height: 8vh;
+        border-radius: 50%;
+        background-color: yellow;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .lo h2{
+        font-size: 30px;
+    }
+    .ko{
+        width: 70%;
+        height: 10vh;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-style: italic;
+    }
+    .kli{
+        width: 60%;
+        height: 10vh;
+        display: flex;
+        justify-content: right;
+        gap: 40px;
+        color: white;
+        
+    }
+    .pil{
+        width: 20%;
+        height: 10vh;
+         display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .pul{
+        width: 20%;
+        height: 10vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .d{
+        width: 12%;
+        height: 10vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .pl{
+         width: 15%;
+        height: 10vh;
+         display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .filter{
+        text-align: center;
+          display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    select{
+        padding: 12px;
+        border-radius: 10px;
+        border: 2px solid #ddd;
+    }
+    .tl{
+        width:100%;
+        height: 74.7vh;
+        display: flex;
+        justify-content: space-between;
+    }
+    
+    .p{
+        width: 15%;
+        height: 9vh;
+        border-radius: 50%;
+        background-color:  palevioletred;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 20px;
+    }
+    .stu{
+        width:  100%;
+        height: 64vh;
+        display: flex;
+        justify-content: right;
+        align-items: center;
+        font-size: 15px;
+    }
+    .cuy{
+        width: 90%;
+        height: 25vh;
+        display: flex;
+        justify-content: right;
+        align-items: center;
+    }
+    .kol{
+        width: 90%;
+        height: 10vh;
+        display: flex;
+        align-items: center;
+    }
+    .gab{
+        width: 100%;
+        height: 38vh;
+    }
+    .vis{
+        width: 100%;
+        height: 19vh;
+    }
+    .mis{
+        width: 100%;
+        height: 18vh;
+    }
+    .lp{
+        width: 100%;
+        height: 75vh;
+        overflow: hidden;
+        position: relative;
+       
+    }
+    .slide-container {
+            display: flex;
+            width: 99.8%;
+            height: 100%;
+            transition: transform 0.6s ease;
+        }
+    .slide{
+        width: 100%;
+        height: 100%;
+        flex-shrink: 0;
+    }
+    .slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0, 0, 0, 0.6);
+            border: none;
+            color: #fff;
+            padding: 12px 16px;
+            font-size: 20px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        #prev {
+            left: 10px;
+        }
+
+        #next {
+            right: 10px;
+        }
+
+        .btn:hover {
+            background: rgba(0, 0, 0, 0.8);
+        }
+
+    .bu{
+        width: 100%;
+        height: 81vh;
+    }
+    .h{
+        width:  100%;
+        height: 20vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .ji{
+        width: 100%;
+        height: 60vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .bks-jil{
+        width: 90%;
+        height: 60vh;
+        display: flex;
+        justify-content: space-between;
+    }
+    .ket{
+        width: 40%;
+        height: 60vh;
+        border-radius: 12%;
+    }
+    .mis{
+        width: 40%;
+        height: 60vh;
+        border-radius: 12%;
+    }
+    .n{
+        width: 100%;
+        height: 8vh;
+        font-size: 20px;
+         display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .c{
+        width: 100%;
+        height: 8vh;
+        font-size: 20px;
+         display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .vi{
+        width: 100%;
+        height: 50vh;
+    }
+    .mi{
+        width: 100%;
+        height: 50vh;
+    }
+    .pol{
+        width: 100%;
+        height: 20vh;
+        font-size: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .vul{
+        width: 100%;
+        height: 80vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .bks-vul{
+        width: 90%;
+        height: 80vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+    }
+    .mal{
+        width: 25%;
+        height: 80vh;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 10px rgba(0, 0, 0,0.08);
+        transition: 0.3s;
+
+    }
+    .mal:hover {
+         transform: translateY(-20px);
+    }
+    .mal img {
+        width: 100%;
+        height: 30vh;
+        border-radius: 12px;
+    }
+    .nah{
+        width: 25%;
+        height: 80vh;
+        border-radius: 12px;
+         overflow: hidden;
+        box-shadow: 0 4px 10px rgba(0, 0, 0,0.08);
+        transition: 0.3s;
+
+    }
+    .nah:hover{
+         transform: translateY(-20px);
+    }
+    .nah img{
+        width: 100%;
+        height: 30vh;
+        border-radius: 12px;
+    }
+    .bil{
+        width: 25%;
+        height: 80vh;
+        border-radius: 12px;
+         overflow: hidden;
+        box-shadow: 0 4px 10px rgba(0, 0, 0,0.08);
+        transition: 0.3s;
+    }
+    .bil:hover{
+    transform: translateY(-20px);
+
+    }
+    .bil img{
+        width: 100%;
+        height: 30vh;
+        border-radius: 12px;
+    }
+    .nu{
+        width: 100%;
+        height: 20vh;
+        font-size: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .jul{
+        width: 100%;
+        height: 100vh;
+        background-image: url("images.jpg");
+        background-size:100%;
+    }
+    .mul{
+        width: 100%;
+        height: 20vh;
+        font-size: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .fal{
+        width: 100%;
+        height: 50vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .skill{
+        width: 90%;
+        height: 50vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 60px;
+        
+    }
+    .jule{
+        width: 25%;
+        height: 50vh;
+        border-radius: 12%;
+        background-color: rgb(91, 141, 234);
+        overflow: hidden;
+        box-shadow: 0 4px 10px rgba(0, 0, 0,0.08);
+        transition: 0.3s;
+    }
+    .jule:hover{
+        transform: translateY(-20px);
+    }
+    .kuli{
+        width: 25%;
+        height: 50vh;
+        border-radius: 12%;
+        background-color: rgb(97, 149, 245);
+        overflow: hidden;
+        box-shadow: 0 4px 10px rgba(0, 0, 0,0.08);
+        transition: 0.3s;
+    }
+    .kuli:hover{
+        transform: translateY(-20px);
+    }
+    .stel{
+        width: 25%;
+        height: 50vh;
+        overflow: hidden;
+        border-radius: 12%;
+        background-color:rgb(91, 143, 240) ;
+        box-shadow: 0 4px 10px rgba(0, 0, 0,0.08);
+        transition: 0.3s;
+    }
+    .stel:hover{
+        transform: translateY(-20px);
+    }
+    .milo{
+        width: 100%;
+        height: 24vh;
+        display: flex;
+        justify-content:center;
+        color:white ;
+        font-size: 40px;
+    }
+    .vill{
+        width: 100%;
+        height: 10vh;
+        display: flex;
+        justify-content: center;
+    }
+    .vill p{
+        font-size: 15px;
+        color: white;
+    }
+    .kio{
+        width: 100%;
+        height: 24vh;
+        display: flex;
+        justify-content: center;
+        color:white ;
+        font-size: 40px;
+    }
+    .oki{
+        width: 100%;
+        height: 10vh;
+        display: flex;
+        justify-content: center;
+    }
+    .oki p {
+        font-size: 15px;
+        color:white ;
+    }
+    .tanjiro{
+         width: 100%;
+        height: 24vh;
+        display: flex;
+        justify-content: center;
+        color:white ;
+        font-size: 40px;
+    }
+    .nezuko{
+         width: 100%;
+        height: 10vh;
+        display: flex;
+        justify-content: center;
+    }
+    .nezuko p{
+        font-size: 15px;
+        color:white ;
+    }
+    .monjiro{
+        width: 100%;
+        height: 25vh;
+        background-color: rgb(102, 101, 101);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .bks-monjiro{
+        width: 90%;
+        height: 25vh;
+    }
+    .inosuke{
+        width: 100%;
+        height: 8vh;
+        color: white;
+        font-style: italic;
+        font-size: 27px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .zenitsu{
+        width: 100%;
+        height: 6vh;
+        color: white;
+        font-style: italic;
+        font-size: 15px;
+        display: flex;
+        justify-content: center;
+    }
+    .kanao{
+        width: 100%;
+        height: 6vh;
+        color: white;
+        font-style: italic;
+        font-size: 15px;
+        display: flex;
+        justify-content: center;
+    }
+    /* =========================
+   RESPONSIVE TABLET
+========================= */
+@media screen and (max-width: 1024px){
+
+    .kp{
+        width: 95%;
+    }
+
+    .kli{
+        gap: 15px;
+        font-size: 14px;
+    }
+
+    .lo{
+        width: 20%;
+    }
+
+    .ko h2{
+        font-size: 22px;
+    }
+
+    .bks-vul{
+        flex-wrap: wrap;
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .mal,
+    .nah,
+    .bil{
+        width: 45%;
+        height: auto;
+    }
+
+    .skill{
+        flex-wrap: wrap;
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .jule,
+    .kuli,
+    .stel{
+        width: 40%;
+    }
+
+    .bks-jil{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        height: auto;
+    }
+
+    .ket,
+    .mis{
+        width: 80%;
+        height: auto;
+    }
+
+    .bu{
+        height: auto;
+        padding-bottom: 30px;
+    }
+
+    .vul{
+        height: auto;
+    }
+
+    .fal{
+        height: auto;
+    }
+}
+
+
+/* =========================
+   RESPONSIVE MOBILE
+========================= */
+@media screen and (max-width: 768px){
+
+    .klik{
+        height: auto;
+    }
+
+    /* NAVBAR */
+    .lop{
+        height: auto;
+        padding: 15px 0;
+    }
+
+    .kp{
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        height: auto;
+    }
+
+    .jil{
+        width: 100%;
+        justify-content: center;
+    }
+
+    .lo{
+        width: 60px;
+        height: 60px;
+    }
+
+    .ko h2{
+        font-size: 20px;
+    }
+
+    .kli{
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        height: auto;
+    }
+
+    .pil,
+    .pul,
+    .d,
+    .pl{
+        width: auto;
+        height: auto;
+    }
+
+    /* SLIDER */
+    .tl{
+        flex-direction: column;
+        height: auto;
+    }
+
+    .lp{
+        height: 40vh;
+    }
+
+    /* TENTANG */
+    .ji{
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .bks-jil{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        height: auto;
+    }
+
+    .ket,
+    .mis{
+        width: 90%;
+        height: auto;
+    }
+
+    .vi,
+    .mi{
+        height: auto;
+        padding: 20px;
+    }
+
+    .vi h2,
+    .mi h2{
+        font-size: 18px;
+    }
+
+    /* BERITA */
+    .vul{
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .bks-vul{
+        flex-direction: column;
+        height: auto;
+    }
+
+    .mal,
+    .nah,
+    .bil{
+        width: 90%;
+        height: auto;
+    }
+
+    .mal img,
+    .nah img,
+    .bil img{
+        height: 25vh;
+    }
+
+    /* STATISTIK */
+    .fal{
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .skill{
+        flex-direction: column;
+        height: auto;
+    }
+
+    .jule,
+    .kuli,
+    .stel{
+        width: 90%;
+        height: auto;
+    }
+
+    /* ALAMAT */
+    .jul{
+        height: 50vh;
+        background-size: cover;
+        background-position: center;
+    }
+
+    /* FOOTER */
+    .monjiro{
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .inosuke{
+        font-size: 22px;
+    }
+
+    .zenitsu,
+    .kanao{
+        font-size: 14px;
+        text-align: center;
+    }
+}
+</style>
+<body>
+    <div class="klik">
+        <div class="lop">
+            <div class="kp">
+                <div class="jil">
+                    <div class="lo">
+                        <h2>🏫</h2>
+                    </div>
+                    <div class="ko">
+                        <h2>Sekolah Bayangkara</h2>
+                    </div>
+                </div>
+                <div class="kli">
+                    <div class="pil">
+                        <p>Beranda</p>
+                    </div>
+                    <div class="pul">
+                       <p>Tentang</p>
+                    </div>
+                    <div class="d">
+                        <p>Berita</p>
+                    </div>
+                    <div class="pl">
+                        <p>Alamat</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="tl">
+            <div class="kal">
+                <div class="k">
+                    <!-- <div class="o">
+                        <div class="p">
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+            <div class="lp">
+                <div class="slide-container" id="slides">
+                    <div class="slide">
+                        <img src="go.jpg" 
+                        alt="pantai">
+                    </div>
+                    <div class="slide">
+                        <img src="wkwkwk.jpg" 
+                        alt="ilmu">
+                    </div>
+                    <div class="slide">
+                        <img src="images.jpg" 
+                        alt="">
+                    </div>
+                </div>
+                <button id="prev" class="btn">«</button>
+                <button id="next" class="btn">»</button>
+            </div>
+        </div>
+        <div class="bu">
+            <div class="h">
+                <h2>TENTANG</h2>
+            </div>
+            <div class="ji">
+                <div class="bks-jil">
+                    <div class="ket">
+                        <div class="n">
+                            <h2>Visi</h2>
+                        </div>
+<hr>
+                        <div class="vi">
+                            <h2>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum eius nemo ea itaque? Accusantium suscipit quasi iste, porro officiis magnam.</h2>
+                        </div>
+                    </div>
+                    <div class="mis">
+                        <div class="c">
+                            <h2>Misi</h2>
+                        </div>
+<hr>
+                        <div class="mi">
+                            <h2>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati inventore doloribus odio a tenetur corrupti accusantium. Nobis, iusto. Cupiditate adipisci saepe molestiae veniam excepturi quia odio.</h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="pol">
+            <h2>Berita</h2>
+        </div>
+        <div class="vul">
+            <div class="bks-vul">
+                <div class="mal">
+                    <img src="project.jpg" alt="">
+                    <h2>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Officia adipisci libero, doloribus provident dolor earum aperiam similique nam totam consequatur.</h2>
+                </div>
+                <div class="nah">
+                    <img src="bisa.jpg" alt="">
+                    <h2>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugit maiores itaque reiciendis veniam tempora quis nesciunt eius? Non, sint recusandae.</h2>
+                </div>
+                <div class="bil">
+                    <img src="project.jpg" alt="">
+                    <h2>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptas cum pariatur assumenda quisquam possimus maxime veritatis! Ex maiores excepturi dolore.</h2>
+                </div>
+            </div>
+        </div>
+        <div class="mul">
+            <h2>Statistik Sekolah Bayangkara</h2>
+        </div>
+        <div class="fal">
+            <div class="skill">
+                <div class="jule">
+                    <div class="milo">
+                        <h2>3.825</h2>
+                    </div>
+                    <div class="vill">
+                        <p>Siswa Aktif</p>
+                    </div>
+                </div>
+                <div class="kuli">
+                    <div class="kio">
+                        <h2>6.456</h2>
+                    </div>
+                    <div class="oki">
+                        <p>Guru dan Staf</p>
+                    </div>
+                </div>
+                <div class="stel">
+                    <div class="tanjiro">
+                        <h2>17.000</h2>
+                    </div>
+                    <div class="nezuko">
+                        <p>Alumni</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="nu">
+            <H2>Alamat</H2>
+        </div>
+        <div class="jul">
+
+        </div>
+        <div class="monjiro">
+            <div class="bks-monjiro">
+                <div class="inosuke">
+                    <p>Contact Us</p>
+                </div>
+                <div class="zenitsu">
+                    <p> Email : @sekolahbayangkara.com</p>
+                </div>
+                <div class="kanao">
+                    <p>Kontak : 083645134</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let posisi = 0; // 0 = slide pertama
+        const slides = document.getElementById("slides");
+
+        document.getElementById("next").onclick = function () {
+            if (posisi === 0) {
+                slides.style.transform = "translateX(-100%)";
+                posisi = 1;
+            } else if (posisi === 1) {
+                slides.style.transform = "translateX(-200%)";
+                posisi = 2;
+            } else {
+                slides.style.transform = "translateX(0)";
+                posisi = 0;
+            }
+        };
+
+        document.getElementById("prev").onclick = function () {
+            if (posisi === 0) {
+                slides.style.transform = "translateX(-200%)";
+                posisi = 2;
+            } else if (posisi === 1) {
+                slides.style.transform = "translateX(0)";
+                posisi = 0;
+            } else {
+                slides.style.transform = "translateX(-100%)";
+                posisi = 1;
+            }
+        };
+    </script>
+</body>
+</html>

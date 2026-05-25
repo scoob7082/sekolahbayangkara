@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>project</title>
+</head>
+<style>
+    body{
+        background-color: palevioletred;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .utama{
+    width: 99.5%;
+    height: 98vh;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-utama{
+    width: 70%;
+    height: 85vh;
+}
+.ui{
+    width: 100%;
+    height: 85vh;
+    display: flex;
+    justify-content: right;
+    background-image:url("wkwkwk.jpg");
+}
+.oi{
+    width: 50%;
+    height: 86vh;
+    background-color: white;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bp{
+    width: 93%;
+    height: 80vh;
+}
+.bks-oi{
+    width: 100%;
+    height: 10vh;
+}
+.klo{
+    width: 100%;
+    height: 10vh;
+}
+.klo p{
+    font-size: 11px;
+    color: rgb(203, 202, 202);
+}
+.si{
+    width: 100%;
+    height: 14vh;
+}
+.si label,input{
+    font-size: 11px;
+    width: 90%;
+    padding: 2px;
+}
+.lop{
+    width: 100%;
+    height: 10vh;
+    border: 2px solid firebrick;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+.lop button{
+    width: 90%;
+    padding: 2%;
+    background-color: black;
+    color: rgb(255, 255, 255);
+    border-radius: 10px;
+    border: 2px solid teal;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+</style>
+<body>
+    <div class="utama">
+        <div class="bks-utama">
+            <div class="ui">
+                <div class="oi">
+                    <div class="bp">
+                        <div class="bks-oi">
+                            <h2>Silahkan Login Disini</h2>
+                            <label for="Username">Username</label><br>
+                            <input type="text" name="username" id="username"><br>
+                            <label for="Password">Password</label><br>
+                            <input type="password" name="password" id="password"><br>
+                            <label for="Role">Role</label><br>
+                            <select name="" id="role">Role
+                                <option value="admin">admin</option>
+                                <option value="user">user</option>
+                                <option value="superadmin">Super Admin</option>
+                            </select><br>
+                            <button id="SaveLogin">Login</button>
+
+                            <div id="hasil"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let Login = document.getElementById("SaveLogin")
+
+
+        Login.addEventListener("click" ,() => {
+
+        let username = document.getElementById("username").value 
+        let password = document.getElementById("password").value
+        let role = document.getElementById("role").value
+        let message ="";
+        let sukses = false;
+
+        // console.log(username)
+        // console.log(password)
+
+       document.getElementById("hasil").innerHTML =
+             username + "<br>password: " + password;
+
+            if (username =="" || password =="") {
+                message = "username dan password wajib di isi !!";  
+            }else if ( username == "admin" && password == "123"){
+                //switch
+                switch(role){
+                case "admin":
+                massage = " anda sebagai admin";
+                sukses = true;
+                break;
+                case "user":
+                massage = "anda sebagai user";
+                sukses = true;
+                break;
+                case "superadmin":
+                massage = "anda sebagai super admin";
+                sukses= true;
+                break;
+                deafult;
+                massage = "role yang dipilih tidak ada";
+                break;
+                }
+                }else{
+                    message = "Username dan Password Salah";
+                }
+
+            // ternary
+            let status = sukses ?"login berhasil":"login gagal";
+            console.log(message)
+
+               //penyimpanan sementara
+               localStorage.setItem("pesanLogin",message);
+               localStorage.setItem("pesanStatus",status);
+               localStorage.setItem("userLogin",username);
+               localStorage.setItem("roleLogin",role);
+
+               // console.log(message)
+              document.getElementById("hasil").innerHTML =  
+               message +"<br>status"+status
+
+               if(sukses){
+                // Lokasi DSalam Javascript
+                window.location.href="project.html";
+               }
+
+        });
+    </script>
+</body>
+</html>
